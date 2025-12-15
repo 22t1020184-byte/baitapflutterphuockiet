@@ -1,0 +1,34 @@
+name: trannguyenphuockiet
+description: "A new Flutter project."
+# Prevent accidental publish to pub.dev
+publish_to: 'none'
+
+# Version
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  dio: ^5.9.0
+  url_launcher: ^6.3.0
+  
+  # Đã chuyển HTTP sang đây!
+  http: ^1.0.0 
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  
+  # Đã xóa http khỏi đây
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - anh/
